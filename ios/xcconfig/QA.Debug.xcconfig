@@ -1,0 +1,7 @@
+// QA flavor — Debug build type
+#include? "../Pods/Target Support Files/Pods-InternalBuildTest/Pods-InternalBuildTest.debug-qa.xcconfig"
+
+ENVFILE=../.env.qa
+
+PRODUCT_NAME = InternalBuildTest QA
+PRODUCT_BUNDLE_IDENTIFIER = com.raikar.flashnews.qa

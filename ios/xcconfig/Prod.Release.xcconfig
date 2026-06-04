@@ -1,0 +1,7 @@
+// Prod flavor — Release build type
+#include? "../Pods/Target Support Files/Pods-InternalBuildTest/Pods-InternalBuildTest.release-prod.xcconfig"
+
+ENVFILE=../.env.prod
+
+PRODUCT_NAME = InternalBuildTest
+PRODUCT_BUNDLE_IDENTIFIER = com.raikar.flashnews

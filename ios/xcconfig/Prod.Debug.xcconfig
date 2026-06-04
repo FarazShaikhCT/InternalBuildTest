@@ -1,0 +1,7 @@
+// Prod flavor — Debug build type
+#include? "../Pods/Target Support Files/Pods-InternalBuildTest/Pods-InternalBuildTest.debug-prod.xcconfig"
+
+ENVFILE=../.env.prod
+
+PRODUCT_NAME = InternalBuildTest
+PRODUCT_BUNDLE_IDENTIFIER = com.raikar.flashnews

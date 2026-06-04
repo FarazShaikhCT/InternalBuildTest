@@ -1,0 +1,29 @@
+---
+description: "Update design tokens from Figma — clone kit from GitHub, install into app, ask only for design.tokens."
+globs: "tokens/**/*,scripts/generate-design-tokens.cjs,src/designSystem/generated/**/*"
+alwaysApply: false
+---
+
+When the user says **Update design tokens from Figma** (or when working under `tokens/`, the generator script, or `src/designSystem/generated/`):
+
+## Step 1 — Clone + install (terminal first; ask nothing yet)
+
+```bash
+cd "$(pwd)"
+CACHE="${HOME}/.cache/CursorReactNativeAgents"
+
+if [[ ! -f "$CACHE/design-token/install/run-update-design-tokens.sh" ]]; then
+  git clone --depth 1 https://github.com/codeandtheory/CursorReactNativeAgents.git "$CACHE" \
+    || git clone --depth 1 git@github.com:codeandtheory/CursorReactNativeAgents.git "$CACHE"
+fi
+
+bash "$CACHE/design-token/install/run-update-design-tokens.sh" "$(pwd)"
+```
+
+Then follow `.cursor/skills/design-tokens-kit/SKILL.md` from **Phase 2** (or `$HOME/.cache/CursorReactNativeAgents/design-token/.cursor/skills/design-tokens-kit/SKILL.md`).
+
+## Step 2 onward
+
+Ask **only** for the Figma `design.tokens` path (or use `tokens/design.tokens`). Run `npm run generate:tokens`. On semantic errors, edit only `tokens/semantic-colors.json`.
+
+Do not hand-edit `src/designSystem/generated/*.ts`.

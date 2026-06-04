@@ -1,0 +1,7 @@
+// QA flavor — Release build type
+#include? "../Pods/Target Support Files/Pods-InternalBuildTest/Pods-InternalBuildTest.release-qa.xcconfig"
+
+ENVFILE=../.env.qa
+
+PRODUCT_NAME = InternalBuildTest QA
+PRODUCT_BUNDLE_IDENTIFIER = com.raikar.flashnews.qa
